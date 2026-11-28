@@ -1,0 +1,7 @@
+streamlit
+google-genai
+pypdf
+plotly
+requests
+pydantic
+python-dotenv
