@@ -1,5 +1,7 @@
 # PathForge AI — AI-Powered Career Development Hackathon
 
+For a code walkthrough, start with the [role definitions](roles_db.py), follow the [matching logic](engine.py), and see how the [Streamlit app](app.py) displays the results.
+
 PathForge AI is an interactive career-intelligence application built with Streamlit. It compares a person's resume, manual skills, and public GitHub activity with weighted skills for a selected career role, then produces a personalized four-week learning plan and short skill quiz.
 
 ## Project status
